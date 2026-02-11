@@ -170,9 +170,9 @@ stats = auto.organize_files()
 
 ## 📞 Contact
 
-- **Upwork**: [Your Upwork Profile Link]
+- **Upwork**: [[Your Upwork Profile Link](https://www.upwork.com/freelancers/~01e52173f797a14450?mp_source=share)]
 - **Email**: 58618441@qq.com
-- **GitHub**: [Your GitHub Profile Link]
+- **GitHub**: [[Your GitHub Profile Link](https://github.com/gladsavage/python-portfolio)]
 
 ---
 
